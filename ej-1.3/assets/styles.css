@@ -1,0 +1,59 @@
+/* Variables CSS */
+:root {
+  --bg: #fef3c7;
+  --fg: #0f172a;
+  --accent: #c1430b;
+  --muted: #475569;
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --space-md: 1.5rem;
+}
+
+/* Reset suave */
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--fg);
+  background: var(--bg);
+}
+
+/* Grid principal */
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-md);
+}
+
+/* Flexbox en navegación */
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+/* Animación al hacer hover */
+.proyecto {
+  transition: transform .2s ease;
+}
+
+.proyecto:hover {
+  transform: translateY(-4px);
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+}
