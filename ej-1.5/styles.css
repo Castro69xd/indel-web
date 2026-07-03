@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #23f535; /* El fondo amarillo vibrante de la foto */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.contenedor-principal {
+  width: 100%;
+  max-width: 750px;
+}
+
+/* Barra de Búsqueda */
+.barra-busqueda {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.barra-busqueda input {
+  flex: 1;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+  border: 2px solid #0f172a;
+  outline: none;
+  font-family: inherit;
+}
+
+.barra-busqueda button {
+  background-color: #0f172a;
+  color: #ffffff;
+  border: none;
+  padding: 0 35px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s;
+}
+
+.barra-busqueda button:hover {
+  background-color: #1e293b;
+}
+
+/* Tarjeta de Resultados */
+.poke-card {
+  background-color: #ffffff;
+  border: 2px solid #0f172a;
+  padding: 35px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Contenedor del Emoji de la foto */
+.poke-foto-contenedor {
+  background-color: #ffedd5;
+  width: 160px;
+  height: 160px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4.5rem; /* Un emoji de fuego gigante */
+}
+
+.poke-info {
+  flex: 1;
+}
+
+.poke-info h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #0f172a;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+}
+
+/* Tipos Badges */
+.poke-tipos {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.badge {
+  color: #ffffff;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Colores de tipos dinámicos */
+.badge.fire { background-color: #ef4444; }
+.badge.flying { background-color: #94a3b8; }
+.badge.default { background-color: #64748b; }
+
+/* Grid de Estadísticas */
+.poke-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 12px;
+  column-gap: 40px;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.poke-stats p strong {
+  color: #475569;
+  font-weight: 500;
+}
+
+.poke-dimensiones {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 12px;
+  margin-top: 5px;
+}
+
+/* Estados */
+.loading, .error {
+  background: white;
+  border: 2px solid #0f172a;
+  padding: 20px;
+  text-align: center;
+  font-weight: 600;
+}
